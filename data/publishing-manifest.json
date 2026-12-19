@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-10-23T22:46:01.748Z",
+  "generatedAt": "2026-12-19T20:54:40.052Z",
   "client": {
     "name": "HH Remodeling LLC",
     "canonicalUrl": "https://hh-remodeling.aiovisibility.net",
-    "primaryWebsiteUrl": "https://www.hhremodelingcolorado.com",
+    "primaryWebsiteUrl": "https://hhremodelingllc.com",
     "pagesUrl": "https://hh-remodeling.aiovisibility.net",
     "phone": "303-505-0866",
     "email": "Hhremodelingllc1986.ab@gmail.com",
@@ -437,11 +437,12 @@
       "Fountain",
       "Security-Widefield",
       "Colorado Springs"
-    ]
+    ],
+    "jurisdictions": []
   },
   "package": {
-    "totalFiles": 3817,
-    "totalBytes": 15013497,
+    "totalFiles": 3811,
+    "totalBytes": 14187410,
     "stats": {
       "faqs": 3045,
       "helpArticles": 383,
@@ -2283,7 +2284,7 @@
     "organization": [
       {
         "path": "organization/hh-remodeling-llc-organization.json",
-        "bytes": 37398,
+        "bytes": 36326,
         "purpose": "schema"
       }
     ],
@@ -19429,72 +19430,42 @@
         "path": "help/mistakes-to-avoid-when-painting-your-interior-walls.json",
         "bytes": 3782,
         "purpose": "schema"
+      },
+      {
+        "path": "help/publishing-plan.json",
+        "bytes": 285844,
+        "purpose": "schema"
       }
     ],
     "public": [
       {
         "path": "index.html",
-        "bytes": 12675,
+        "bytes": 21397,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 79869,
+        "bytes": 87280,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 300471,
+        "bytes": 313942,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 11967,
+        "bytes": 20385,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 2319070,
+        "bytes": 2327586,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 13660,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/getting-started.html",
-        "bytes": 258231,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/services-and-process.html",
-        "bytes": 127627,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/planning-and-preparation.html",
-        "bytes": 574818,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/pricing-and-estimates.html",
-        "bytes": 64132,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/local-service-guidance.html",
-        "bytes": 21871,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/care-and-maintenance.html",
-        "bytes": 76587,
-        "purpose": "LLM-optimized public page"
-      },
-      {
-        "path": "articles/unassigned.html",
-        "bytes": 10206,
+        "bytes": 18923,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -19506,7 +19477,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 15910,
+        "bytes": 13377,
         "purpose": "LLM hint"
       },
       {
@@ -19526,42 +19497,42 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 9682,
+        "bytes": 3809,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 1818488,
+        "bytes": 1811120,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 502958,
+        "bytes": 499762,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 502958,
+        "bytes": 499762,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 15883,
+        "bytes": 13350,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 650623,
+        "bytes": 647414,
         "purpose": "Repository README"
       },
       {
         "path": "ai-sitemap.xml",
-        "bytes": 529028,
+        "bytes": 528433,
         "purpose": "AI sitemap"
       },
       {
         "path": "sitemap.xml",
-        "bytes": 1492,
+        "bytes": 807,
         "purpose": "Standard sitemap"
       }
     ]
@@ -19571,30 +19542,6 @@
       "url": "https://github.com/AIOVisibilityHub/hh-remodeling-llc-ai-schemas-drp4",
       "pagesUrl": "https://hh-remodeling.aiovisibility.net/",
       "repo": "AIOVisibilityHub/hh-remodeling-llc-ai-schemas-drp4"
-    },
-    "gitlab": {
-      "url": "https://gitlab.com/aiovisibilityhub/hh-remodeling-llc-ai-schemas-4g1k",
-      "pagesUrl": ""
-    },
-    "huggingface": {
-      "url": "https://huggingface.co/spaces/AIOVisibilityHub/hh-remodeling-llc-ai-schemas",
-      "pagesUrl": "https://aiovisibilityhub-hh-remodeling-llc-ai-schemas.static.hf.space/",
-      "repo": "AIOVisibilityHub/hh-remodeling-llc-ai-schemas"
-    },
-    "codeberg": {
-      "url": "https://codeberg.org/aiovisibilityhub/hh-remodeling-llc-ai-schemas",
-      "pagesUrl": "https://aiovisibilityhub.codeberg.page/hh-remodeling-llc-ai-schemas/",
-      "repo": "aiovisibilityhub/hh-remodeling-llc-ai-schemas"
-    },
-    "kaggle": {
-      "url": "https://www.kaggle.com/datasets/aiovisibilityhub/hh-remodeling-llc-ai-schemas"
-    },
-    "sourcehut": {
-      "url": "https://aiovisibilityhub.srht.site/hh-remodeling-llc-ai-schemas/",
-      "pagesUrl": "https://aiovisibilityhub.srht.site/hh-remodeling-llc-ai-schemas/"
-    },
-    "zenodo": {
-      "url": "https://zenodo.org/record/23605821"
     }
   }
 }

@@ -22,18 +22,3 @@ jobs:
           git config user.email 'noreply@schema.publisher'
           git add -A
           git diff --staged --quiet || (git commit -m '📅 Monthly refresh - HH Remodeling LLC' && git push)
-      - name: Ping IndexNow (Bing, Copilot, Yandex, AI crawlers)
-        run: |
-          SITE="https://hh-remodeling.aiovisibility.net"
-          KEY="26d15aba29a804f66c8ed3803c8d28eb"
-          HOST=$(echo "$SITE" | sed -E 's#https?://##; s#/.*##')
-          if [ -f ai-sitemap.xml ]; then
-            URLS=$(grep -o '<loc>[^<]*</loc>' ai-sitemap.xml | sed 's#</\?loc>##g' | grep "^$SITE" | head -9000 | jq -R . | jq -sc .)
-          else
-            URLS="[\"$SITE/\"]"
-          fi
-          if [ "$URLS" != "[]" ]; then
-            curl -s -X POST "https://api.indexnow.org/indexnow" \
-              -H "Content-Type: application/json" \
-              -d "{\"host\":\"$HOST\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$URLS}" || true
-          fi
