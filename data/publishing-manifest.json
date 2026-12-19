@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-19T20:54:40.052Z",
+  "generatedAt": "2026-12-19T20:55:21.990Z",
   "client": {
     "name": "HH Remodeling LLC",
     "canonicalUrl": "https://hh-remodeling.aiovisibility.net",
@@ -442,7 +442,7 @@
   },
   "package": {
     "totalFiles": 3811,
-    "totalBytes": 14187410,
+    "totalBytes": 14144892,
     "stats": {
       "faqs": 3045,
       "helpArticles": 383,
@@ -19440,32 +19440,32 @@
     "public": [
       {
         "path": "index.html",
-        "bytes": 21397,
+        "bytes": 14135,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "about.html",
-        "bytes": 87280,
+        "bytes": 80164,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "services.html",
-        "bytes": 313942,
+        "bytes": 306613,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "contact.html",
-        "bytes": 20385,
+        "bytes": 13396,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "faqs.html",
-        "bytes": 2327586,
+        "bytes": 2320517,
         "purpose": "LLM-optimized public page"
       },
       {
         "path": "articles.html",
-        "bytes": 18923,
+        "bytes": 11909,
         "purpose": "LLM-optimized public page"
       }
     ],
@@ -19477,7 +19477,7 @@
       },
       {
         "path": "llms.txt",
-        "bytes": 13377,
+        "bytes": 13406,
         "purpose": "LLM hint"
       },
       {
@@ -19497,32 +19497,32 @@
       },
       {
         "path": "related-destinations.json",
-        "bytes": 3809,
+        "bytes": 3867,
         "purpose": "Cross-Destination Index (Related AI Data Sources)"
       },
       {
         "path": "ai-data.html",
-        "bytes": 1811120,
+        "bytes": 1811178,
         "purpose": "Master AI data index"
       },
       {
         "path": "llms-full.txt",
-        "bytes": 499762,
+        "bytes": 499791,
         "purpose": "Extended LLM context"
       },
       {
         "path": "llms-full.md",
-        "bytes": 499762,
+        "bytes": 499791,
         "purpose": "Extended LLM context (markdown)"
       },
       {
         "path": "full-context.md",
-        "bytes": 13350,
+        "bytes": 13379,
         "purpose": "Full markdown context"
       },
       {
         "path": "README.md",
-        "bytes": 647414,
+        "bytes": 647443,
         "purpose": "Repository README"
       },
       {
@@ -19540,7 +19540,7 @@
   "destinations": {
     "github": {
       "url": "https://github.com/AIOVisibilityHub/hh-remodeling-llc-ai-schemas-drp4",
-      "pagesUrl": "https://hh-remodeling.aiovisibility.net/",
+      "pagesUrl": "https://aiovisibilityhub.github.io/hh-remodeling-llc-ai-schemas-drp4/",
       "repo": "AIOVisibilityHub/hh-remodeling-llc-ai-schemas-drp4"
     }
   }

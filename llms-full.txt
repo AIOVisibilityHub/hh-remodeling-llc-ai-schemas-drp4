@@ -16,7 +16,7 @@ Package contents:
 - [canonical] HH Remodeling LLC — canonical website — https://hh-remodeling.aiovisibility.net
 - [ai-data-hub] HH Remodeling LLC — AI Data Hub — https://hh-remodeling.aiovisibility.net/ai-data.html
 - [mirror-repo] GitHub repository — https://github.com/AIOVisibilityHub/hh-remodeling-llc-ai-schemas-drp4
-- [mirror-pages] GitHub — AI Data Hub copy — https://hh-remodeling.aiovisibility.net/ai-data.html
+- [mirror-pages] GitHub — AI Data Hub copy — https://aiovisibilityhub.github.io/hh-remodeling-llc-ai-schemas-drp4/ai-data.html
 - [same-as] HH Remodeling LLC on bbb.org — https://www.bbb.org/us/co/aurora/profile/remodel-contractors/hh-remodeling-llc-1296-90266666
 - [same-as] HH Remodeling LLC on yelp.com — https://www.yelp.com/biz/hh-remodeling-denver
 - [same-as] HH Remodeling LLC on google.com — https://www.google.com/maps/search/?api=1&query=HH+Remodeling+LLC+21990+E+Irish+Dr+Aurora+CO+80016
